@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart – Rathod Service</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="cart">
+  <div class="container">
+    <div class="nav">
+      <div class="brand">
+        <img src="assets/logo.png" alt="Rathod Service Logo">
+        <span>Rathod Service</span>
+      </div>
+      <div class="navlinks">
+        <a class="badge" href="index.html">Home</a>
+        <a class="badge" href="shop.html">Shop</a>
+      </div>
+    </div>
+
+    <h1>Your Cart</h1>
+    <div id="cart" class="kv"></div>
+
+    <div class="card" style="margin-top:12px">
+      <div class="kv">
+        <span class="badge">Total: <span id="total">₹0</span></span>
+        <button class="btn" onclick="fakeCheckout()">Checkout (Demo)</button>
+      </div>
+      <p class="note" style="margin-top:8px">Payments are simulated. To enable real payments later, integrate Razorpay/PayU/Stripe in production.</p>
+    </div>
+
+    <div class="footer">© 2025 Rathod Service • Demo Storefront</div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
